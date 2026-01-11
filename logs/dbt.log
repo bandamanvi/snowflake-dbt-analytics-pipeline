@@ -1,0 +1,59 @@
+[0m14:41:53.375567 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10789add0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108a1d420>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108a1d030>]}
+
+
+============================== 14:41:53.379469 | 33e54539-d813-42a3-acd9-6021ae348cc9 ==============================
+[0m14:41:53.379469 [info ] [MainThread]: Running with dbt=1.11.2
+[0m14:41:53.380075 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'invocation_command': 'dbt init dbt_tpch_pipeline', 'target_path': 'None', 'fail_fast': 'False', 'quiet': 'False', 'log_format': 'default', 'write_json': 'True', 'use_experimental_parser': 'False', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'no_print': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': '/Users/manvi/.dbt', 'printer_width': '80', 'introspect': 'True', 'version_check': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'empty': 'None', 'cache_selected_only': 'False', 'log_path': 'logs', 'warn_error': 'None'}
+[0m14:41:53.390652 [info ] [MainThread]: Creating dbt configuration folder at /Users/manvi/.dbt
+[0m14:41:53.391793 [debug] [MainThread]: Starter project path: /Users/manvi/projects/resume_snowflake_tpch/.venv/lib/python3.10/site-packages/dbt/include/starter_project
+[0m14:41:53.396425 [info ] [MainThread]: 
+Your new dbt project "dbt_tpch_pipeline" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m14:41:53.396756 [info ] [MainThread]: Setting up your profile.
+[0m14:42:03.135042 [error] [MainThread]: Encountered an error:
+list index out of range
+[0m14:42:03.139802 [error] [MainThread]: Traceback (most recent call last):
+  File "/Users/manvi/projects/resume_snowflake_tpch/.venv/lib/python3.10/site-packages/dbt/cli/requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+  File "/Users/manvi/projects/resume_snowflake_tpch/.venv/lib/python3.10/site-packages/dbt/cli/requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/manvi/projects/resume_snowflake_tpch/.venv/lib/python3.10/site-packages/dbt/cli/main.py", line 483, in init
+    results = task.run()
+  File "/Users/manvi/projects/resume_snowflake_tpch/.venv/lib/python3.10/site-packages/dbt/task/init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "/Users/manvi/projects/resume_snowflake_tpch/.venv/lib/python3.10/site-packages/dbt/task/init.py", line 261, in setup_profile
+    adapter = self.ask_for_adapter_choice()
+  File "/Users/manvi/projects/resume_snowflake_tpch/.venv/lib/python3.10/site-packages/dbt/task/init.py", line 243, in ask_for_adapter_choice
+    return available_adapters[numeric_choice - 1]
+IndexError: list index out of range
+
+[0m14:42:03.149380 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 9.837987, "process_in_blocks": "0", "process_kernel_time": 0.127103, "process_mem_max_rss": "102465536", "process_out_blocks": "0", "process_user_time": 1.07455}
+[0m14:42:03.150313 [debug] [MainThread]: Command `dbt init` failed at 14:42:03.150150 after 9.84 seconds
+[0m14:42:03.150911 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10789add0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108a1fc40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108a1e560>]}
+[0m14:42:03.151488 [debug] [MainThread]: Flushing usage events
+[0m14:42:03.410338 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:42:12.803031 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110412da0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1128c1390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1128c0fa0>]}
+
+
+============================== 14:42:12.806826 | 11cabbbe-272f-4c39-99ec-bdcaad55195e ==============================
+[0m14:42:12.806826 [info ] [MainThread]: Running with dbt=1.11.2
+[0m14:42:12.807431 [debug] [MainThread]: running dbt with arguments {'profiles_dir': '/Users/manvi/.dbt', 'empty': 'None', 'cache_selected_only': 'False', 'static_parser': 'True', 'debug': 'False', 'warn_error': 'None', 'send_anonymous_usage_stats': 'True', 'invocation_command': 'dbt init dbt_tpch_pipeline', 'no_print': 'None', 'version_check': 'True', 'fail_fast': 'False', 'write_json': 'True', 'use_colors': 'True', 'log_path': 'logs', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'partial_parse': 'True', 'indirect_selection': 'eager', 'target_path': 'None', 'log_format': 'default', 'introspect': 'True', 'quiet': 'False'}
+[0m14:42:12.818659 [info ] [MainThread]: A project called dbt_tpch_pipeline already exists here.
+[0m14:42:12.820063 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.08006567, "process_in_blocks": "0", "process_kernel_time": 0.124868, "process_mem_max_rss": "101335040", "process_out_blocks": "0", "process_user_time": 1.075708}
+[0m14:42:12.820476 [debug] [MainThread]: Command `dbt init` succeeded at 14:42:12.820387 after 0.08 seconds
+[0m14:42:12.820770 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110412da0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1128c1750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1128c2020>]}
+[0m14:42:12.821082 [debug] [MainThread]: Flushing usage events
+[0m14:42:12.997861 [debug] [MainThread]: An error was encountered while trying to flush usage events

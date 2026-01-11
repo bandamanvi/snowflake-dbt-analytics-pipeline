@@ -1,0 +1,12 @@
+# dbt
+target/
+dbt_packages/
+
+# python
+.venv/
+
+# secrets
+profiles.yml
+
+# OS files
+.DS_Store

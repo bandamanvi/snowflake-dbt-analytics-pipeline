@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: tpch_raw
+    database: RESUME_ANALYTICS_DB
+    schema: RAW
+    tables:
+      - name: RAW_ORDERS
+      - name: RAW_LINEITEM
+      - name: RAW_CUSTOMER
+      - name: RAW_PART
+      - name: RAW_SUPPLIER
+      - name: RAW_NATION
+      - name: RAW_REGION
